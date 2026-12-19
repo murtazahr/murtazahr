@@ -11,11 +11,11 @@ PhD researcher at the University of Melbourne, working at the intersection of **
 <!-- LIFE:START -->
 <div align="center">
 
-<img src="assets/life.svg?v=20261218" alt="My contribution graph playing Conway's Game of Life">
+<img src="assets/life.svg?v=20261219" alt="My contribution graph playing Conway's Game of Life">
 
 **🪨 The colony reached a stable population of 4 cells after 85 generations.**
 
-<sub>Founded by 139 cells, one for each day I contributed in the last year · updated 18 Dec 2026</sub>
+<sub>Founded by 139 cells, one for each day I contributed in the last year · updated 19 Dec 2026</sub>
 
 </div>
 <!-- LIFE:END -->
